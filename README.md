@@ -21,4 +21,5 @@ El CV fue creado utilizando tecnologías frontend básicas y librerías populare
 - Formulario de contacto con validación en tiempo real
 - Interacciones dinámicas usando jQuery
 
-## Estructura del proyecto
+## Enlace de GitHub
+Your site is live at https://caromedel.github.io/cv-web-interactivo/
