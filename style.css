@@ -1,0 +1,28 @@
+body {
+scroll-behavior: smooth;
+}
+
+.seccion {
+padding: 20px;
+border-radius: 10px;
+transition: background-color 0.4s, transform 0.4s;
+}
+
+.seccion.visible {
+background-color: #f1f1f1;
+transform: translateY(0);
+}
+
+body.dark {
+background-color: #121212;
+color: white;
+}
+
+body.dark .seccion.visible {
+background-color: #1f1f1f;
+}
+
+body.dark footer {
+background-color: #1f1f1f;
+color: white;
+}
